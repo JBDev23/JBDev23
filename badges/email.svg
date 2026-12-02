@@ -1,14 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="98" height="42" viewBox="0 0 98 42" role="img" aria-label="Email">
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="42" viewBox="0 0 94 42" role="img" aria-label="Email">
   <title>Email</title>
-  <!-- Hard neo-brutalist offset shadow -->
-  <rect x="3" y="3" width="94" height="36" fill="#FF3300"/>
-  <!-- Main button surface -->
-  <rect x="0.75" y="0.75" width="94" height="36" fill="#111111" stroke="#FFFFFF" stroke-width="1.5"/>
-  <!-- Mail envelope icon -->
-  <g transform="translate(14, 10.75)" fill="none" stroke="#FF3300" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="1.5" y="3" width="13" height="10" rx="1"/>
-    <path d="M2 3.8l6 4.7 6-4.7"/>
-  </g>
-  <!-- Label -->
-  <text x="38" y="23" fill="#FFFFFF" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="0.8">EMAIL</text>
+  <rect x="5" y="5" width="86" height="34" fill="#FF3300" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="1" y="1" width="86" height="34" fill="#FFFFFF"/>
+  <text x="44" y="22.5" text-anchor="middle" fill="#0D0D0D" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800" letter-spacing="0.9">EMAIL</text>
 </svg>

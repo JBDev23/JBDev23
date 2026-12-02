@@ -2,16 +2,16 @@
   <b>Español</b> · <a href="./README.en.md">English</a>
 </p>
 
-<a href="https://www.jbdev23.com/es">
+<a href="https://www.jbdev23.com/es" target="_blank" rel="noopener noreferrer">
   <img src="./header-es.png" alt="JBDEV23 — Jordi Barrachina Méndez | Ingeniero Software FullStack" width="100%" />
 </a>
 
 <p align="center">
-  <a href="https://www.jbdev23.com/es"><img src="./badges/portfolio.svg" alt="Portfolio" height="40" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/jordi-barrachina-mendez/"><img src="./badges/linkedin.svg" alt="LinkedIn" height="40" /></a>&nbsp;
-  <a href="https://www.jbdev23.com/cv/CV_Jordi_Barrachina_ES_Visual.pdf"><img src="./badges/cv-visual.svg" alt="CV Visual PDF" height="40" /></a>&nbsp;
-  <a href="https://www.jbdev23.com/cv/CV_Jordi_Barrachina_ES_ATS.pdf"><img src="./badges/cv-ats.svg" alt="CV ATS PDF" height="40" /></a>&nbsp;
-  <a href="mailto:jordibarrachinam@gmail.com"><img src="./badges/email.svg" alt="Email" height="40" /></a>
+  <a href="https://www.jbdev23.com/es" target="_blank" rel="noopener noreferrer"><img src="./badges/portfolio.svg" alt="Portfolio" height="40" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/jordi-barrachina-mendez/" target="_blank" rel="noopener noreferrer"><img src="./badges/linkedin.svg" alt="LinkedIn" height="40" /></a>&nbsp;
+  <a href="https://www.jbdev23.com/cv/CV_Jordi_Barrachina_ES_Visual.pdf" target="_blank" rel="noopener noreferrer"><img src="./badges/cv-visual.svg" alt="CV Visual PDF" height="40" /></a>&nbsp;
+  <a href="https://www.jbdev23.com/cv/CV_Jordi_Barrachina_ES_ATS.pdf" target="_blank" rel="noopener noreferrer"><img src="./badges/cv-ats.svg" alt="CV ATS PDF" height="40" /></a>&nbsp;
+  <a href="mailto:jordibarrachinam@gmail.com" target="_blank" rel="noopener noreferrer"><img src="./badges/email.svg" alt="Email" height="40" /></a>
 </p>
 
 ---
@@ -30,32 +30,39 @@ Estudiante de 4º curso de **Ingeniería Informática** en la **Universitat Poli
 ### Proyectos destacados
 
 <p align="center">
-  <a href="https://www.movemberalcoivalencia.org"><img src="./cards/es/movember.svg" alt="Movember Alcoi-València" width="48.5%" /></a>&nbsp;
-  <a href="https://github.com/JBDev23/click-and-chef"><img src="./cards/es/click-and-chef.svg" alt="Click'N Chef" width="48.5%" /></a>
+  <a href="https://www.movemberalcoivalencia.org" target="_blank" rel="noopener noreferrer"><img src="./cards/es/movember.svg" alt="Movember Alcoi-València" width="48.5%" /></a>&nbsp;
+  <a href="https://github.com/JBDev23/click-and-chef" target="_blank" rel="noopener noreferrer"><img src="./cards/es/click-and-chef.svg" alt="Click'N Chef" width="48.5%" /></a>
 </p>
 
 <p align="center">
-  <a href="https://www.filofarra.beer/es"><img src="./cards/es/filofarra.svg" alt="FiloFarra" width="48.5%" /></a>&nbsp;
-  <a href="https://www.jbdev23.com/es/proyectos/enda-app"><img src="./cards/es/enda-app.svg" alt="EndaApp & Servidor NAS" width="48.5%" /></a>
+  <a href="https://www.filofarra.beer/es" target="_blank" rel="noopener noreferrer"><img src="./cards/es/filofarra.svg" alt="FiloFarra" width="48.5%" /></a>&nbsp;
+  <a href="https://www.jbdev23.com/es/proyectos/enda-app" target="_blank" rel="noopener noreferrer"><img src="./cards/es/enda-app.svg" alt="EndaApp & Servidor NAS" width="48.5%" /></a>
 </p>
 
 <p align="center">
-  <a href="https://inazuma-docs.vercel.app"><img src="./cards/es/inazuma.svg" alt="Inazuma Endavant" width="48.5%" /></a>&nbsp;
-  <a href="https://github.com/JBDev23/quorum"><img src="./cards/es/quorum-hydraflow.svg" alt="quorum & HydraFlow" width="48.5%" /></a>
+  <a href="https://inazuma-docs.vercel.app" target="_blank" rel="noopener noreferrer"><img src="./cards/es/inazuma.svg" alt="Inazuma Endavant" width="48.5%" /></a>&nbsp;
+  <a href="https://www.jcpconstrucciones.com/" target="_blank" rel="noopener noreferrer"><img src="./cards/es/jcp.svg" alt="JCP Construcciones" width="48.5%" /></a>
 </p>
 
 <p align="center">
-  <sub>
-    Repositorios relacionados:
-    <a href="https://github.com/JBDev23/inazuma-eleven-endavant">Inazuma Monorepo</a> ·
-    <a href="https://github.com/JBDev23/jdd-nfc">App NFC</a> ·
-    <a href="https://github.com/JBDev23/hydraflow">HydraFlow</a> ·
-    <a href="https://devpost.com/software/quorum-u1zkid">quorum (Devpost)</a>
-  </sub>
+  <a href="https://github.com/JBDev23/quorum" target="_blank" rel="noopener noreferrer"><img src="./cards/es/quorum.svg" alt="quorum" width="48.5%" /></a>&nbsp;
+  <a href="https://github.com/JBDev23/hydraflow" target="_blank" rel="noopener noreferrer"><img src="./cards/es/hydraflow.svg" alt="HydraFlow" width="48.5%" /></a>
+</p>
+
+#### Repositorios relacionados
+
+<p align="center">
+  <a href="https://github.com/JBDev23/inazuma-eleven-endavant" target="_blank" rel="noopener noreferrer"><img src="./cards/es/repo-inazuma-monorepo.svg" alt="Inazuma Monorepo" width="48.5%" /></a>&nbsp;
+  <a href="https://github.com/JBDev23/jdd-nfc" target="_blank" rel="noopener noreferrer"><img src="./cards/es/repo-jdd-nfc.svg" alt="JDD NFC App" width="48.5%" /></a>
 </p>
 
 <p align="center">
-  Explora los 13 proyectos completos (incluyendo <b>JCP Construcciones</b>, <b>WeavyAI</b> y <b>Schoolyard Wheel</b>) en <a href="https://www.jbdev23.com/es/proyectos"><b>jbdev23.com/es/proyectos ↗</b></a>
+  <a href="https://github.com/JBDev23/inazuma-scripts" target="_blank" rel="noopener noreferrer"><img src="./cards/es/repo-inazuma-scripts.svg" alt="Inazuma Scripts" width="48.5%" /></a>&nbsp;
+  <a href="https://devpost.com/software/quorum-u1zkid" target="_blank" rel="noopener noreferrer"><img src="./cards/es/repo-quorum-devpost.svg" alt="quorum Devpost" width="48.5%" /></a>
+</p>
+
+<p align="center">
+  <a href="https://www.jbdev23.com/es/proyectos" target="_blank" rel="noopener noreferrer"><img src="./cards/es/all-projects.svg" alt="Explora los 13 proyectos completos en jbdev23.com/es/proyectos" width="98%" /></a>
 </p>
 
 ---

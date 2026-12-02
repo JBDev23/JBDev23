@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="98" viewBox="0 0 850 98" role="img" aria-label="Explora todos los proyectos y casos de estudio">
+  <title>Explora todos los proyectos y casos de estudio</title>
+  <rect x="5" y="5" width="842" height="88" fill="#FF3300"/>
+  <rect x="1" y="1" width="842" height="88" fill="#0F0F0F" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="24" y="27" fill="#FFFF00" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="800" letter-spacing="1">PORTFOLIO COMPLETO · 13 PROYECTOS</text>
+  <text x="24" y="51" fill="#FFFFFF" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="800">Explora todos los proyectos y casos de estudio</text>
+  <text x="24" y="72" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Incluyendo WeavyAI, Schoolyard Wheel, Sociograma IA y más.</text>
+  <rect x="675" y="29" width="145" height="36" fill="#FF3300" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="671" y="25" width="145" height="36" fill="#FFFFFF"/>
+  <text x="743" y="47.5" text-anchor="middle" fill="#0D0D0D" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="0.8">VER PROYECTOS ↗</text>
+</svg>
