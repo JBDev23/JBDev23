@@ -18,16 +18,24 @@
 
 ### Sobre mí
 
-Estudiante de 4º curso de **Ingeniería Informática** en la **Universitat Politècnica de València (ETSINF)**, especializado en **Ingeniería del Software**, y desarrollador **Full-Stack** construyendo aplicaciones web, móviles e infraestructura Linux/Docker en producción.
+Soy **Jordi Barrachina Méndez**, estudiante de 4º curso de **Ingeniería Informática** en la **ETSINF (UPV, València)**, especializado en **Ingeniería del Software**, y desarrollador **Full-Stack** enfocado en construir soluciones reales línea a línea.
 
-- Seleccionado entre los **8 mejores perfiles técnicos** del **Hackathon Cátedra Mercadona IT (UPV, 2026)**.
-- Desarrollo plataformas reales para clientes, hackathones e iniciativas solidarias y juveniles.
-- Mantengo mi propio **servidor NAS en Ubuntu Server** con cifrado LUKS, Docker, Tailscale y Cloudflare Tunnels.
-- Más allá del teclado: **Judo** (cinturón marrón), **impresión 3D con Blender** y voluntariado.
+- **Web & Backend:** Next.js, React, NestJS, TypeScript, Tailwind CSS, Prisma, PostgreSQL y Supabase.
+- **Mobile:** React Native y Expo (tiempo real, pagos con RevenueCat y lectura NFC offline).
+- **Infraestructura & Otros:** Docker, Linux (Ubuntu Server, NAS propio cifrado con LUKS, Tailscale y Cloudflare Tunnels), Python, Java/Spring Boot y flujos con IA (Ollama, Groq, n8n).
+- **Proyectos & Hackathones:** Desarrollo plataformas en producción para clientes y organizaciones (*Movember Alcoi-València*, *FiloFarra*, *JCP Construcciones*) y participo en hackathones competitivos — seleccionado entre los **8 mejores perfiles técnicos** del **Hackathon Cátedra Mercadona IT (UPV, 2026)**.
+- **Fuera del teclado:** **Judo** (cinturón marrón), diseño e impresión 3D con **Blender**, voluntariado juvenil e iniciativas solidarias.
+
+Actualmente abierto a **prácticas en empresa** y **proyectos freelance**.
 
 ---
 
 ### Proyectos destacados
+
+<p align="center">
+  <a href="https://devpost.com/software/quorum-u1zkid" target="_blank" rel="noopener noreferrer"><img src="./cards/es/quorum.svg" alt="quorum" width="48.5%" /></a>&nbsp;
+  <a href="https://inazuma-docs.vercel.app" target="_blank" rel="noopener noreferrer"><img src="./cards/es/inazuma.svg" alt="Inazuma Endavant" width="48.5%" /></a>
+</p>
 
 <p align="center">
   <a href="https://www.movemberalcoivalencia.org" target="_blank" rel="noopener noreferrer"><img src="./cards/es/movember.svg" alt="Movember Alcoi-València" width="48.5%" /></a>&nbsp;
@@ -36,17 +44,12 @@ Estudiante de 4º curso de **Ingeniería Informática** en la **Universitat Poli
 
 <p align="center">
   <a href="https://www.filofarra.beer/es" target="_blank" rel="noopener noreferrer"><img src="./cards/es/filofarra.svg" alt="FiloFarra" width="48.5%" /></a>&nbsp;
-  <a href="https://www.jbdev23.com/es/proyectos/enda-app" target="_blank" rel="noopener noreferrer"><img src="./cards/es/enda-app.svg" alt="EndaApp & Servidor NAS" width="48.5%" /></a>
+  <a href="https://www.jbdev23.com/es/proyectos/enda-app" target="_blank" rel="noopener noreferrer"><img src="./cards/es/enda-app.svg" alt="EndaApp & NAS" width="48.5%" /></a>
 </p>
 
 <p align="center">
-  <a href="https://inazuma-docs.vercel.app" target="_blank" rel="noopener noreferrer"><img src="./cards/es/inazuma.svg" alt="Inazuma Endavant" width="48.5%" /></a>&nbsp;
-  <a href="https://www.jcpconstrucciones.com/" target="_blank" rel="noopener noreferrer"><img src="./cards/es/jcp.svg" alt="JCP Construcciones" width="48.5%" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/JBDev23/quorum" target="_blank" rel="noopener noreferrer"><img src="./cards/es/quorum.svg" alt="quorum" width="48.5%" /></a>&nbsp;
-  <a href="https://github.com/JBDev23/hydraflow" target="_blank" rel="noopener noreferrer"><img src="./cards/es/hydraflow.svg" alt="HydraFlow" width="48.5%" /></a>
+  <a href="https://github.com/JBDev23/hydraflow" target="_blank" rel="noopener noreferrer"><img src="./cards/es/hydraflow.svg" alt="Hydraflow" width="48.5%" /></a>&nbsp;
+  <a href="https://www.jcpconstrucciones.com" target="_blank" rel="noopener noreferrer"><img src="./cards/es/jcp.svg" alt="JCP Construcciones" width="48.5%" /></a>
 </p>
 
 #### Repositorios relacionados
@@ -58,7 +61,7 @@ Estudiante de 4º curso de **Ingeniería Informática** en la **Universitat Poli
 
 <p align="center">
   <a href="https://github.com/JBDev23/inazuma-scripts" target="_blank" rel="noopener noreferrer"><img src="./cards/es/repo-inazuma-scripts.svg" alt="Inazuma Scripts" width="48.5%" /></a>&nbsp;
-  <a href="https://devpost.com/software/quorum-u1zkid" target="_blank" rel="noopener noreferrer"><img src="./cards/es/repo-quorum-devpost.svg" alt="quorum Devpost" width="48.5%" /></a>
+  <a href="https://github.com/JBDev23/quorum" target="_blank" rel="noopener noreferrer"><img src="./cards/es/repo-quorum.svg" alt="quorum Repositorio" width="48.5%" /></a>
 </p>
 
 <p align="center">

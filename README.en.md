@@ -18,16 +18,24 @@
 
 ### About Me
 
-4th-year **Computer Engineering** student at **Universitat Politècnica de València (ETSINF)**, specializing in **Software Engineering**, and **Full-Stack Developer** shipping production web apps, mobile apps, and self-hosted Linux/Docker infrastructure.
+I'm **Jordi Barrachina Méndez**, a 4th-year **Computer Engineering** student at **ETSINF (Universitat Politècnica de València)**, specializing in **Software Engineering**, and a **Full-Stack Developer** focused on building real solutions line by line.
 
-- Selected among the **Top 8 technical profiles** at the **Cátedra Mercadona IT Hackathon (UPV, 2026)**.
-- Building real-world platforms for clients, hackathons, and charity/youth initiatives.
-- Running my own **LUKS-encrypted Ubuntu Server NAS** with Docker, Tailscale, and Cloudflare Tunnels.
-- Off the keyboard: **Judo** (Brown Belt), **3D printing & Blender**, and local volunteering.
+- **Web & Backend:** Next.js, React, NestJS, TypeScript, Tailwind CSS, Prisma, PostgreSQL, and Supabase.
+- **Mobile:** React Native and Expo (real-time features, RevenueCat monetization, and offline NFC reading).
+- **Infrastructure & More:** Docker, Linux (Ubuntu Server, self-hosted LUKS-encrypted NAS, Tailscale, Cloudflare Tunnels), Python, Java/Spring Boot, and AI workflows (Ollama, Groq, n8n).
+- **Projects & Hackathons:** Shipping production platforms for real clients and organizations (*Movember Alcoi-València*, *FiloFarra*, *JCP Construcciones*) and competing in hackathons — selected among the **Top 8 technical profiles** at the **Cátedra Mercadona IT Hackathon (UPV, 2026)**.
+- **Off the keyboard:** **Judo** (Brown Belt), 3D design & printing with **Blender**, youth volunteering, and charity initiatives.
+
+Currently open to **internships** and **freelance projects**.
 
 ---
 
 ### Featured Projects
+
+<p align="center">
+  <a href="https://devpost.com/software/quorum-u1zkid" target="_blank" rel="noopener noreferrer"><img src="./cards/en/quorum.svg" alt="quorum" width="48.5%" /></a>&nbsp;
+  <a href="https://inazuma-docs.vercel.app" target="_blank" rel="noopener noreferrer"><img src="./cards/en/inazuma.svg" alt="Inazuma Endavant" width="48.5%" /></a>
+</p>
 
 <p align="center">
   <a href="https://www.movemberalcoivalencia.org" target="_blank" rel="noopener noreferrer"><img src="./cards/en/movember.svg" alt="Movember Alcoi-València" width="48.5%" /></a>&nbsp;
@@ -36,17 +44,12 @@
 
 <p align="center">
   <a href="https://www.filofarra.beer/es" target="_blank" rel="noopener noreferrer"><img src="./cards/en/filofarra.svg" alt="FiloFarra" width="48.5%" /></a>&nbsp;
-  <a href="https://www.jbdev23.com/en/work/enda-app" target="_blank" rel="noopener noreferrer"><img src="./cards/en/enda-app.svg" alt="EndaApp & Self-Hosted NAS" width="48.5%" /></a>
+  <a href="https://www.jbdev23.com/en/work/enda-app" target="_blank" rel="noopener noreferrer"><img src="./cards/en/enda-app.svg" alt="EndaApp & NAS" width="48.5%" /></a>
 </p>
 
 <p align="center">
-  <a href="https://inazuma-docs.vercel.app" target="_blank" rel="noopener noreferrer"><img src="./cards/en/inazuma.svg" alt="Inazuma Endavant" width="48.5%" /></a>&nbsp;
-  <a href="https://www.jcpconstrucciones.com/" target="_blank" rel="noopener noreferrer"><img src="./cards/en/jcp.svg" alt="JCP Construcciones" width="48.5%" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/JBDev23/quorum" target="_blank" rel="noopener noreferrer"><img src="./cards/en/quorum.svg" alt="quorum" width="48.5%" /></a>&nbsp;
-  <a href="https://github.com/JBDev23/hydraflow" target="_blank" rel="noopener noreferrer"><img src="./cards/en/hydraflow.svg" alt="HydraFlow" width="48.5%" /></a>
+  <a href="https://github.com/JBDev23/hydraflow" target="_blank" rel="noopener noreferrer"><img src="./cards/en/hydraflow.svg" alt="Hydraflow" width="48.5%" /></a>&nbsp;
+  <a href="https://www.jcpconstrucciones.com" target="_blank" rel="noopener noreferrer"><img src="./cards/en/jcp.svg" alt="JCP Construcciones" width="48.5%" /></a>
 </p>
 
 #### Related Repositories
@@ -58,7 +61,7 @@
 
 <p align="center">
   <a href="https://github.com/JBDev23/inazuma-scripts" target="_blank" rel="noopener noreferrer"><img src="./cards/en/repo-inazuma-scripts.svg" alt="Inazuma Scripts" width="48.5%" /></a>&nbsp;
-  <a href="https://devpost.com/software/quorum-u1zkid" target="_blank" rel="noopener noreferrer"><img src="./cards/en/repo-quorum-devpost.svg" alt="quorum Devpost" width="48.5%" /></a>
+  <a href="https://github.com/JBDev23/quorum" target="_blank" rel="noopener noreferrer"><img src="./cards/en/repo-quorum.svg" alt="quorum Repository" width="48.5%" /></a>
 </p>
 
 <p align="center">
