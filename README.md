@@ -1,214 +1,128 @@
-# ¡Hola! - Hello!
-Soy **Jordi**, un programador en formación con muchas ganas de aprender. Actualmente estudio **Ingeniería Informática** en la **Universidad Politécnica de Valencia**, finalizando mi cuarto curso con especialidad en **Ingeniería del Software**.  
+<p align="right">
+  <b>English</b> · <a href="./README.es.md">Español</a>
+</p>
 
-**Visita mi [Portafolio Web (jbdev23.com)](https://www.jbdev23.com/es) para conocer más sobre mí y mis proyectos.**
-
-<details>
-    <summary>Haz click para ver más - Español</summary>
-<br>
-  
-Fuera de la universidad, me formo continuamente en diferentes áreas de la informática. He orientado mi perfil hacia el **desarrollo web y móvil moderno**, trabajando activamente con **React, React Native, Next.js y NestJS**, usando principalmente **TypeScript** y **Tailwind CSS**. Mantengo una base sólida en **Java** y utilizo **Python** para resolver retos de programación y lógica.  
-
-Además de la programación, me interesa la **impresión 3D**, el **diseño audiovisual** y la **robótica**. Otra parte fundamental de mi vida es la **solidaridad**, participando en diversos proyectos como **Novaterra** o **Movember**.  
-
----
-
-## Tecnologías  
-<div style="display: flex; flex-wrap: wrap; gap: 10px;">
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</div>
-
----
-
-## Proyectos Destacados  
-
-**Quorum**  
-Aplicación móvil diseñada para modernizar la gobernanza comunitaria y facilitar la toma de decisiones asíncrona. Construida con React Native y Supabase, integra un sistema completo de votaciones, gestión de usuarios en tiempo real y monetización a través de RevenueCat, ofreciendo una experiencia fluida y escalable. Proyecto desarrollado como participación para la Shipathon 2026.  
-* [Pitch y Demo (Devpost)](https://devpost.com/software/quorum-u1zkid)
-* [Repositorio App](https://github.com/JBDev23/quorum)
-
-**Inazuma Eleven Endavant**  
-Ecosistema híbrido físico-digital para un torneo de fútbol chapas, desarrollado para **Juniors M.D. Endavant**. Combina una PWA de gestión (plantilla, scouting, mercado, instalaciones, tácticas e inventario), un **Match Referee** offline con arbitraje en tiempo real, una **app Android NFC** (protocolo NDEF) para inyectar energía en pulseras sin internet, y un backend **NestJS + PostgreSQL**. Validado en un campamento real con ~80 participantes.  
-* [Landing interactiva](https://inazuma-docs.vercel.app/) — arquitectura, demos y cómo funciona todo el ecosistema
-
-Repositorios del proyecto
-* [Endavant Web](https://github.com/JBDev23/inazuma-eleven-endavant)  
-* [JDD NFC App](https://github.com/JBDev23/jdd-nfc)  
-* [Inazuma Scripts](https://github.com/JBDev23/inazuma-scripts)  
-* [Docs Landing](https://github.com/JBDev23/inazuma-docs) — código de la landing
-
-**HydraFlow**  
-Aplicación de código abierto para el registro de agua, desarrollada con **React Native**. Actualmente en fase de pruebas.  
-* [Repositorio App](https://github.com/JBDev23/hydraflow)
-
-**Portafolio Personal**  
-Mi portafolio web personal, diseñado y desarrollado para mostrar mis proyectos, habilidades y experiencia profesional. Construido con Next.js y animaciones fluidas con Framer Motion, priorizando el rendimiento y una experiencia de usuario moderna.  
-* [Ver Web](https://www.jbdev23.com)  
-* [Ver Repositorio](https://github.com/JBDev23/jbdev23.com)  
-
-**JCP Obras y Construcciones Landing Page**  
-Proyecto desarrollado para un cliente real, JCP Obras y Construcciones. JCP ofrece servicio de construcción y reformas en L'Alcoià, el Comtat y La Vall d'Albaida.
-* [Web JCP Obras y Construcciones](https://www.jcpconstrucciones.com/)
-
-**Optimizador de Sociogramas con IA (WeavyAI)**  
-Proyecto desarrollado para la hackathon TechForEquality. Utiliza inteligencia artificial para analizar y optimizar sociogramas.
-* [Ver Demo en Vivo](https://sociograma-ia-frontend.vercel.app)
-* [Ver Repositorio](https://github.com/JBDev23/sociograma-ia)
-
-**Schoolyard Wheel**  
-Generador de disposiciones mensuales de zonas de patio para el curso escolar. Es una forma sencilla y justa de repartir las zonas de vigilancia del patio a lo largo del año: sin hacerlo a mano, sin favoritismos y con un resultado fácil de compartir.
-* [Repositorio](https://github.com/JBDev23/schoolyard-wheel)
-
-**Web Interactiva - Campaña Voluntariado 2026**  
-Aplicación web *Mobile-First* desarrollada con **React, TypeScript y Tailwind v4** para el centro Juniors M.D. Endavant. Incluye un visor modal inmersivo interactivo, reproductor de audio integrado, diseño adaptativo con CSS Columns y optimización de metaetiquetas (SEO/OG).
-* [Ver Demo en Vivo](https://jesucristo-superstar.vercel.app)
-* [Ver Repositorio](https://github.com/JBDev23/jesucristo-superstar)
-
-**Sorteo Medieval**  
-Página web para el sorteo de la rifa de la II Cena Medieval Solidaria en beneficio de la asociación Novaterra.
-* [Ver Demo en Vivo](https://jbdev23.github.io/SorteoMedieval/)
-* [Ver Repositorio](https://github.com/JBDev23/SorteoMedieval)
-
----
-
-## Sobre Mí  
-* Apasionado por la tecnología y la Ingeniería de Software.  
-* Siempre aprendiendo nuevas herramientas y perfeccionando mi arquitectura de código.  
-* Mi objetivo es convertirme en un **Desarrollador Full Stack** versátil.  
-* También me interesa el diseño UI/UX y el diseño e impresión 3D.   
-
----
-
-## En qué Estoy Trabajando  
-* Desarrollando la web oficial de **Movember Alcoy-Valencia** (lanzamiento previsto para noviembre).
-* Desarrollando una **aplicación web** de gestión para un voluntariado y mejorando mi **portafolio**.
-* Resolviendo retos de programación y algoritmia con **Python**.
-
----
-
-## Contacto  
-* Email: [jordibarrachinam@gmail.com](mailto:jordibarrachinam@gmail.com)  
-* LinkedIn: [Jordi Barrachina Méndez](https://www.linkedin.com/in/jordi-barrachina-méndez/)  
-* Twitter: [@JordiB_23](https://x.com/JordiB_23) 
-
----
-
-</details>
-
-I’m **Jordi**, a programmer in training with a strong desire to learn. I am currently studying **Computer Engineering** at the **Polytechnic University of Valencia**, finishing my fourth year with a specialization in **Software Engineering**.  
-
-**Check out my [Web Portfolio (jbdev23.com)](https://www.jbdev23.com/en) to know more about me and my projects.**
-
-<details>
-  <summary>Click to see more - English</summary>
-  
-<br>
-
-Outside of university, I continuously train in different areas of computer science. I have focused my profile on **modern web and mobile development**, actively working with **React, React Native, Next.js, and NestJS**, primarily using **TypeScript** and **Tailwind CSS**. I maintain a solid foundation in **Java** and use **Python** for programming challenges and logic solving.  
-
-In addition to programming, I am passionate about **3D printing**, **audiovisual design**, and **robotics**. Another fundamental part of my life is **solidarity**, participating in various projects such as **Novaterra** and **Movember**.  
-
----
-
-## Technologies  
-<div style="display: flex; flex-wrap: wrap; gap: 10px;">
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</div>
-
----
-
-## Featured Projects  
-
-**Quorum**  
-Mobile application designed to modernize community governance and facilitate asynchronous decision-making. Built with React Native and Supabase, it integrates a complete voting system, real-time user management, and monetization via RevenueCat, offering a seamless and scalable experience. Developed as a submission for Shipathon 2026.  
-* [Pitch & Demo (Devpost)](https://devpost.com/software/quorum-u1zkid)
-* [App Repository](https://github.com/JBDev23/quorum)
-
-**Inazuma Eleven Endavant**  
-Hybrid physical-digital ecosystem for a tabletop football tournament, built for **Juniors M.D. Endavant**. It combines a management PWA (roster, scouting, free agents, facilities, tactics, and inventory), an offline **Match Referee** with real-time arbitration, a native **Android NFC app** (NDEF) that writes energy to wristbands offline, and a **NestJS + PostgreSQL** backend. Successfully run at a real camp with ~80 participants.  
-* [Interactive landing](https://inazuma-docs.vercel.app/) — architecture, demos, and how the full ecosystem works
-
-Project repositories  
-* [Endavant Web](https://github.com/JBDev23/inazuma-eleven-endavant)  
-* [JDD NFC App](https://github.com/JBDev23/jdd-nfc)  
-* [Inazuma Scripts](https://github.com/JBDev23/inazuma-scripts)  
-* [Docs Landing](https://github.com/JBDev23/inazuma-docs) — landing source code
-
-**HydraFlow**  
-Open-source water tracking application built with **React Native**. Currently in testing phase.
-* [App Repository](https://github.com/JBDev23/hydraflow)
-
-**Personal Portfolio**  
-My personal portfolio web, designed and developed to showcase my projects, skills, and professional experience. Built with Next.js and fluid animations with Framer Motion, prioritizing performance and a modern user experience.  
-* [Live Web](https://www.jbdev23.com/en)  
-* [Repository](https://github.com/JBDev23/jbdev23.com)  
-
-**JCP Obras y Construcciones Landing Page**
-Project developed for a real client, JCP Obras y Construcciones. JCP offers construction and renovation services in L'Alcoià, el Comtat, and La Vall d'Albaida.
-* [Web JCP Obras y Construcciones](https://www.jcpconstrucciones.com/)
-
-**AI Sociogram Optimizer (WeavyAI)** 
-Project developed for the TechForEquality hackathon. It uses artificial intelligence to analyze and optimize sociograms.
-* [Live Demo](https://sociograma-ia-frontend.vercel.app)
-* [Repository](https://github.com/JBDev23/sociograma-ia)
-
-**Schoolyard Wheel**  
-Monthly playground zone assignment generator for the school year. It is a simple and fair way to distribute playground supervision zones throughout the year: without doing it manually, without favoritism, and with an easily shareable result.
-* [Repository](https://github.com/JBDev23/schoolyard-wheel)
-
-**Interactive Web - 2026 Volunteer Campaign**  
-*Mobile-First* web application developed with **React, TypeScript, and Tailwind v4** for the Juniors M.D. Endavant center. It features an immersive interactive modal viewer, integrated audio player, adaptive design with CSS Columns, and SEO/OG tag optimization.
-* [Live Demo](https://jesucristo-superstar.vercel.app)
-* [Repository](https://github.com/JBDev23/jesucristo-superstar)
-
-**Medieval Raffle (Sorteo Medieval)**  
-Website for the raffle draw of the II Solidarity Medieval Dinner for the benefit of the Novaterra association.
-* [Live Demo](https://jbdev23.github.io/SorteoMedieval/)
-* [Repository](https://github.com/JBDev23/SorteoMedieval)
-
----
-
-## About Me  
-* Passionate about technology and Software Engineering.  
-* Constantly learning new tools and improving my code architecture.  
-* My goal is to become a versatile **Full Stack Developer**.  
-* I'm also interested in **UI/UX design** and **3D modeling & printing**.   
-
----
-
-## What I'm Working On  
-* Developing the official website for **Movember Alcoy-Valencia** (scheduled for launch this November).
-* Developing a **web application** for volunteer management and improving my **portfolio**.  
-* Solving algorithmic and programming challenges with **Python**.  
-
----
-
-## Contact  
-* Email: [jordibarrachinam@gmail.com](mailto:jordibarrachinam@gmail.com)  
-* LinkedIn: [Jordi Barrachina Méndez](https://www.linkedin.com/in/jordi-barrachina-méndez/)  
-* Twitter: [@JordiB_23](https://x.com/JordiB_23)  
-</details>
-
----
-
-<a href="https://www.jbdev23.com/es" target="_blank" rel="noopener noreferrer" align="center">
-  <img src="banner.webp" width="100%" style="border-radius: 25px;">
+<a href="https://www.jbdev23.com/en">
+  <img src="./header.png" alt="JBDEV23 — Jordi Barrachina Méndez | Full-Stack Software Engineer" width="100%" />
 </a>
+
+<p align="center">
+  <a href="https://www.jbdev23.com/en">
+    <img src="https://img.shields.io/badge/PORTFOLIO-JBDEV23.COM-FF3300?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/jordi-barrachina-mendez/">
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.jbdev23.com/cv/CV_Jordi_Barrachina_EN_Visual.pdf">
+    <img src="https://img.shields.io/badge/CV-VISUAL_PDF-111111?style=for-the-badge&logo=adobeacrobatreader&logoColor=FFFF00" alt="CV Visual PDF" />
+  </a>
+  <a href="https://www.jbdev23.com/cv/CV_Jordi_Barrachina_EN_ATS.pdf">
+    <img src="https://img.shields.io/badge/CV-ATS_PDF-111111?style=for-the-badge&logo=readthedocs&logoColor=FFFFFF" alt="CV ATS PDF" />
+  </a>
+  <a href="mailto:jordibarrachinam@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-CONTACT-111111?style=for-the-badge&logo=gmail&logoColor=FF3300" alt="Email" />
+  </a>
+</p>
+
+---
+
+### About Me
+
+4th-year **Computer Engineering** student at **Universitat Politècnica de València (ETSINF)**, specializing in **Software Engineering**, and **Full-Stack Developer** shipping production web apps, mobile apps, and self-hosted Linux/Docker infrastructure.
+
+- 🏆 Selected among the **Top 8 technical profiles** at the **Cátedra Mercadona IT Hackathon (UPV, 2026)**.
+- 🚀 Building real-world platforms for clients, hackathons, and charity/youth initiatives.
+- 🛠️ Running my own **LUKS-encrypted Ubuntu Server NAS** with Docker, Tailscale, and Cloudflare Tunnels.
+- 🥋 Off the keyboard: **Judo** (Brown Belt), **3D printing & Blender**, and local volunteering.
+
+---
+
+### Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://www.movemberalcoivalencia.org">Movember Alcoi-València</a></h4>
+      <img src="https://img.shields.io/badge/PRODUCTION-€1,492_RAISED_·_1,700_KM-FF3300?style=flat-square" alt="Impact" />
+      <p>Trilingual (<code>ES/VA/EN</code>) charity platform for the 2026 campaign: event bookings, interactive 3D apron viewer (Three.js), pickup codes & live Move 60K leaderboard.</p>
+      <p><code>Next.js</code> · <code>TypeScript</code> · <code>Supabase</code> · <code>Three.js</code> · <code>Resend</code></p>
+      <p><a href="https://www.movemberalcoivalencia.org"><b>Live Site ↗</b></a> · <a href="https://www.jbdev23.com/en/work/movember-alcoi-valencia">Case Study</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/JBDev23/click-and-chef">Click'N Chef</a></h4>
+      <img src="https://img.shields.io/badge/HACKATHON_MERCADONA_IT-TOP_8_PROFILE-FFFF00?style=flat-square&logoColor=black" alt="Top 8" />
+      <p>AI full-stack prototype customizing meals and generating shopping kits from ~4,700 real Mercadona catalog items via intelligent ingredient search & LLM orchestration.</p>
+      <p><code>Next.js</code> · <code>Spring Boot</code> · <code>n8n</code> · <code>Ollama / Llama 3.1</code> · <code>Docker</code></p>
+      <p><a href="https://github.com/JBDev23/click-and-chef"><b>GitHub ↗</b></a> · <a href="https://www.jbdev23.com/en/work/click-and-chef">Case Study</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://www.filofarra.beer/es">FiloFarra</a></h4>
+      <img src="https://img.shields.io/badge/PRODUCTION-~100_ATTENDEES_·_QR_CHECK--IN-22C55E?style=flat-square" alt="Production" />
+      <p>Bilingual (<code>ES/VA</code>) ticketing platform with allergy tracking, admin payment validation, automated single-use QR passes by email & built-in mobile QR door scanner.</p>
+      <p><code>Next.js</code> · <code>TypeScript</code> · <code>Supabase</code> · <code>Resend</code> · <code>next-intl</code></p>
+      <p><a href="https://www.filofarra.beer/es"><b>Live Site ↗</b></a> · <a href="https://www.jbdev23.com/en/work/filofarra">Case Study</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://www.jbdev23.com/en/work/enda-app">EndaApp &amp; Self-Hosted NAS</a></h4>
+      <img src="https://img.shields.io/badge/INFRA_+_APP-IN_PROGRESS-111111?style=flat-square" alt="In Progress" />
+      <p>Ubuntu Server + Docker NAS with full-disk LUKS/VeraCrypt encryption, Dropbear SSH pre-boot unlock, Tailscale & Cloudflare Tunnels, hosting internal services & EndaApp.</p>
+      <p><code>Docker</code> · <code>Linux</code> · <code>NestJS</code> · <code>Next.js</code> · <code>Prisma</code> · <code>PostgreSQL</code></p>
+      <p><a href="https://www.jbdev23.com/en/work/enda-app"><b>Architecture &amp; Details ↗</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://inazuma-docs.vercel.app">Inazuma Endavant</a></h4>
+      <img src="https://img.shields.io/badge/ECOSYSTEM-MONOREPO_+_OFFLINE_NFC-FF3300?style=flat-square" alt="Ecosystem" />
+      <p>Multiplatform gamification suite: NestJS/PostgreSQL backend, two Next.js PWAs, dedicated React Native app for offline NFC (<code>NDEF</code>) card reading, Python scripts & docs.</p>
+      <p><code>NestJS</code> · <code>Next.js</code> · <code>React Native</code> · <code>PostgreSQL</code> · <code>Python</code></p>
+      <p><a href="https://inazuma-docs.vercel.app"><b>Docs ↗</b></a> · <a href="https://github.com/JBDev23/inazuma-eleven-endavant">Monorepo</a> · <a href="https://github.com/JBDev23/jdd-nfc">NFC App</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/JBDev23/quorum">quorum</a> &amp; <a href="https://github.com/JBDev23/hydraflow">HydraFlow</a></h4>
+      <img src="https://img.shields.io/badge/MOBILE-REACT_NATIVE_+_EXPO-0077B5?style=flat-square" alt="Mobile" />
+      <p>Full-stack mobile apps: <b>quorum</b> (async community governance voting for Shipathon 2026) and <b>HydraFlow</b> (gamified daily hydration tracker with NestJS backend, Beta).</p>
+      <p><code>React Native</code> · <code>Expo</code> · <code>NestJS</code> · <code>Supabase</code> · <code>RevenueCat</code></p>
+      <p><a href="https://github.com/JBDev23/quorum"><b>quorum ↗</b></a> · <a href="https://github.com/JBDev23/hydraflow"><b>HydraFlow ↗</b></a> · <a href="https://devpost.com/software/quorum-u1zkid">Devpost</a></p>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  Explore all 13 projects (including <b>JCP Construcciones</b>, <b>WeavyAI</b>, and <b>Schoolyard Wheel</b>) at <a href="https://www.jbdev23.com/en/work"><b>jbdev23.com/en/work ↗</b></a>
+</p>
+
+---
+
+### Tech Stack
+
+**Frontend & Mobile**
+
+![Next.js](https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-111111?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-111111?style=for-the-badge&logo=expo&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-111111?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
+![Three.js](https://img.shields.io/badge/Three.js-111111?style=for-the-badge&logo=threedotjs&logoColor=white)
+
+**Backend & Data**
+
+![NestJS](https://img.shields.io/badge/NestJS-111111?style=for-the-badge&logo=nestjs&logoColor=E0234E)
+![Node.js](https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=nodedotjs&logoColor=339933)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-111111?style=for-the-badge&logo=springboot&logoColor=6DB33F)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111111?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+![Supabase](https://img.shields.io/badge/Supabase-111111?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
+![Prisma](https://img.shields.io/badge/Prisma-111111?style=for-the-badge&logo=prisma&logoColor=white)
+
+**Infrastructure, Languages & Tools**
+
+![Docker](https://img.shields.io/badge/Docker-111111?style=for-the-badge&logo=docker&logoColor=2496ED)
+![Linux](https://img.shields.io/badge/Ubuntu_Server-111111?style=for-the-badge&logo=ubuntu&logoColor=E95420)
+![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=3776AB)
+![Java](https://img.shields.io/badge/Java-111111?style=for-the-badge&logo=openjdk&logoColor=FF3300)
+![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=F05032)
+![Figma](https://img.shields.io/badge/Figma-111111?style=for-the-badge&logo=figma&logoColor=F24E1E)
+![Blender](https://img.shields.io/badge/Blender-111111?style=for-the-badge&logo=blender&logoColor=F5792A)
