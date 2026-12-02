@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="205" viewBox="0 0 420 205" role="img" aria-label="Click'N Chef">
+  <title>Click'N Chef</title>
+  <!-- Neo-brutalist hard offset shadow -->
+  <rect x="5" y="5" width="412" height="196" fill="#FFFF00"/>
+  <!-- Main card surface -->
+  <rect x="1" y="1" width="412" height="196" fill="#0F0F0F" stroke="#FFFFFF" stroke-width="1.5"/>
+  <!-- Title & external indicator -->
+  <text x="20" y="34" fill="#FFFFFF" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="800" letter-spacing="0.2">Click'N Chef</text>
+  <text x="394" y="34" text-anchor="end" fill="#FFFF00" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="800">↗</text>
+  <!-- Status / Impact badge -->
+  <rect x="20" y="46" width="214" height="21" fill="#FFFF00"/>
+  <text x="28" y="60" fill="#0D0D0D" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="800" letter-spacing="0.6">HACKATHON MERCADONA IT · TOP 8</text>
+  <!-- Description -->
+  <text x="20" y="92" fill="#D4D4D8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">AI full-stack prototype customizing meals and</text>
+  <text x="20" y="110" fill="#D4D4D8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">building shopping kits from ~4,700 real Mercadona</text>
+  <text x="20" y="128" fill="#D4D4D8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">catalog items via smart search &amp; LLM orchestration.</text>
+  <!-- Divider -->
+  <line x1="20" y1="147" x2="394" y2="147" stroke="#262626" stroke-width="1"/>
+  <!-- Tech stack chips -->
+  <rect x="20" y="160" width="58" height="22" fill="#171717" stroke="#3F3F46" stroke-width="1"/>
+  <text x="49" y="174.5" text-anchor="middle" fill="#E4E4E7" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.4">NEXT.JS</text>
+  <rect x="84" y="160" width="83" height="22" fill="#171717" stroke="#3F3F46" stroke-width="1"/>
+  <text x="125" y="174.5" text-anchor="middle" fill="#E4E4E7" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.4">SPRING BOOT</text>
+  <rect x="173" y="160" width="33" height="22" fill="#171717" stroke="#3F3F46" stroke-width="1"/>
+  <text x="189" y="174.5" text-anchor="middle" fill="#E4E4E7" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.4">N8N</text>
+  <rect x="212" y="160" width="70" height="22" fill="#171717" stroke="#3F3F46" stroke-width="1"/>
+  <text x="247" y="174.5" text-anchor="middle" fill="#E4E4E7" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.4">LLAMA 3.1</text>
+  <rect x="288" y="160" width="52" height="22" fill="#171717" stroke="#3F3F46" stroke-width="1"/>
+  <text x="314" y="174.5" text-anchor="middle" fill="#E4E4E7" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.4">DOCKER</text>
+</svg>

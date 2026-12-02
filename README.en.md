@@ -1,0 +1,92 @@
+<p align="right">
+  <a href="./README.md">Español</a> · <b>English</b>
+</p>
+
+<a href="https://www.jbdev23.com/en">
+  <img src="./header.png" alt="JBDEV23 — Jordi Barrachina Méndez | Full-Stack Software Engineer" width="100%" />
+</a>
+
+<p align="center">
+  <a href="https://www.jbdev23.com/en"><img src="./badges/portfolio.svg" alt="Portfolio" height="40" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/jordi-barrachina-mendez/"><img src="./badges/linkedin.svg" alt="LinkedIn" height="40" /></a>&nbsp;
+  <a href="https://www.jbdev23.com/cv/CV_Jordi_Barrachina_EN_Visual.pdf"><img src="./badges/cv-visual.svg" alt="CV Visual PDF" height="40" /></a>&nbsp;
+  <a href="https://www.jbdev23.com/cv/CV_Jordi_Barrachina_EN_ATS.pdf"><img src="./badges/cv-ats.svg" alt="CV ATS PDF" height="40" /></a>&nbsp;
+  <a href="mailto:jordibarrachinam@gmail.com"><img src="./badges/email.svg" alt="Email" height="40" /></a>
+</p>
+
+---
+
+### About Me
+
+4th-year **Computer Engineering** student at **Universitat Politècnica de València (ETSINF)**, specializing in **Software Engineering**, and **Full-Stack Developer** shipping production web apps, mobile apps, and self-hosted Linux/Docker infrastructure.
+
+- Selected among the **Top 8 technical profiles** at the **Cátedra Mercadona IT Hackathon (UPV, 2026)**.
+- Building real-world platforms for clients, hackathons, and charity/youth initiatives.
+- Running my own **LUKS-encrypted Ubuntu Server NAS** with Docker, Tailscale, and Cloudflare Tunnels.
+- Off the keyboard: **Judo** (Brown Belt), **3D printing & Blender**, and local volunteering.
+
+---
+
+### Featured Projects
+
+<p align="center">
+  <a href="https://www.movemberalcoivalencia.org"><img src="./cards/en/movember.svg" alt="Movember Alcoi-València" width="48.5%" /></a>&nbsp;
+  <a href="https://github.com/JBDev23/click-and-chef"><img src="./cards/en/click-and-chef.svg" alt="Click'N Chef" width="48.5%" /></a>
+</p>
+
+<p align="center">
+  <a href="https://www.filofarra.beer/es"><img src="./cards/en/filofarra.svg" alt="FiloFarra" width="48.5%" /></a>&nbsp;
+  <a href="https://www.jbdev23.com/en/work/enda-app"><img src="./cards/en/enda-app.svg" alt="EndaApp & Self-Hosted NAS" width="48.5%" /></a>
+</p>
+
+<p align="center">
+  <a href="https://inazuma-docs.vercel.app"><img src="./cards/en/inazuma.svg" alt="Inazuma Endavant" width="48.5%" /></a>&nbsp;
+  <a href="https://github.com/JBDev23/quorum"><img src="./cards/en/quorum-hydraflow.svg" alt="quorum & HydraFlow" width="48.5%" /></a>
+</p>
+
+<p align="center">
+  <sub>
+    Related links:
+    <a href="https://github.com/JBDev23/inazuma-eleven-endavant">Inazuma Monorepo</a> ·
+    <a href="https://github.com/JBDev23/jdd-nfc">NFC App</a> ·
+    <a href="https://github.com/JBDev23/hydraflow">HydraFlow</a> ·
+    <a href="https://devpost.com/software/quorum-u1zkid">quorum (Devpost)</a>
+  </sub>
+</p>
+
+<p align="center">
+  Explore all 13 projects (including <b>JCP Construcciones</b>, <b>WeavyAI</b>, and <b>Schoolyard Wheel</b>) at <a href="https://www.jbdev23.com/en/work"><b>jbdev23.com/en/work ↗</b></a>
+</p>
+
+---
+
+### Tech Stack
+
+**Frontend & Mobile**
+
+![Next.js](https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-111111?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-111111?style=for-the-badge&logo=expo&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-111111?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
+![Three.js](https://img.shields.io/badge/Three.js-111111?style=for-the-badge&logo=threedotjs&logoColor=white)
+
+**Backend & Data**
+
+![NestJS](https://img.shields.io/badge/NestJS-111111?style=for-the-badge&logo=nestjs&logoColor=E0234E)
+![Node.js](https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=nodedotjs&logoColor=339933)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-111111?style=for-the-badge&logo=springboot&logoColor=6DB33F)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111111?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+![Supabase](https://img.shields.io/badge/Supabase-111111?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
+![Prisma](https://img.shields.io/badge/Prisma-111111?style=for-the-badge&logo=prisma&logoColor=white)
+
+**Infrastructure, Languages & Tools**
+
+![Docker](https://img.shields.io/badge/Docker-111111?style=for-the-badge&logo=docker&logoColor=2496ED)
+![Linux](https://img.shields.io/badge/Ubuntu_Server-111111?style=for-the-badge&logo=ubuntu&logoColor=E95420)
+![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=3776AB)
+![Java](https://img.shields.io/badge/Java-111111?style=for-the-badge&logo=openjdk&logoColor=FF3300)
+![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=F05032)
+![Figma](https://img.shields.io/badge/Figma-111111?style=for-the-badge&logo=figma&logoColor=F24E1E)
+![Blender](https://img.shields.io/badge/Blender-111111?style=for-the-badge&logo=blender&logoColor=F5792A)
